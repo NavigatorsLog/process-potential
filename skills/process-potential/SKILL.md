@@ -122,21 +122,15 @@ When something changes, go through every line that rested on the old version: st
 - Press its buttons yourself first. Working on screen doesn't show that the real thing works.
 - For anything that has to hold, lift or turn, do the sum in the open, call it an estimate, and give a try that loads it past what it needs. Never call anything safe, strong enough or approved.
 
-**The tools come with this skill.** The scripts are in `${CLAUDE_SKILL_DIR}/scripts/` (`scripts/` beside this file), what to read is in `references/`, and working samples are in `examples/`. Run each script by its full path from the maker's own folder, so their files never land in the skill's. Read only the file you need. Fix what the tools flag before the maker sees it.
+## 5. Making the pictures yourself
 
-| For | Read | Run |
-|---|---|---|
-| Sizes from a photo | `references/mockup.md` | `python3 ${CLAUDE_SKILL_DIR}/scripts/sizes.py photo.json` |
-| Inventory and 3D mockups | `references/mockup.md` | `python3 ${CLAUDE_SKILL_DIR}/scripts/mockup.py inventory.md ideas.json mockups.html` |
-| Building or testing steps, a picture each, with the energy and the hand skills | `references/mockup.md` | `python3 ${CLAUDE_SKILL_DIR}/scripts/mockup.py inventory.md ideas.json build.html steps.txt` |
-| One hand skill in pictures, right now | | `python3 ${CLAUDE_SKILL_DIR}/scripts/howto.py "strip wire" card.html` |
-| Choosing between products on a shelf | the top of `scripts/shop.py` | `python3 ${CLAUDE_SKILL_DIR}/scripts/shop.py project.md shelf.txt shopping.html` |
-| Marks on their photo | the top of `scripts/mark.py` | `python3 ${CLAUDE_SKILL_DIR}/scripts/mark.py photo.jpg marks.json marked.jpg` |
-| Starting the project file once an idea is picked, and checking it later | the top of `scripts/carry.py` | `python3 ${CLAUDE_SKILL_DIR}/scripts/carry.py inventory.md ideas.json "The idea"`, then the same with `project.md` added |
-| A drawing, and lines the map can't use | `references/quality.md` | `python3 ${CLAUDE_SKILL_DIR}/scripts/draw.py project.md out` |
-| The page to keep, at the end | the top of `scripts/final.py` | `python3 ${CLAUDE_SKILL_DIR}/scripts/final.py project.md steps.txt build.pdf inventory.md ideas.json "The idea"`, and `--ledger ledger.md` |
-| A 3D walkthrough | `references/walkthrough.md` | |
-| A share card | the top of `scripts/share.py` | `python3 ${CLAUDE_SKILL_DIR}/scripts/share.py card.txt card.png` |
-| What the project took | the top of `scripts/ledger.py` | `python3 ${CLAUDE_SKILL_DIR}/scripts/ledger.py ledger.md paid "screws" 6.48 receipt` |
+This edition is a guide only. It brings no tools, so you make the pages and pictures with your own code when you can run it.
 
-**If code won't run here:** say so once, do the fit sums in the open, and draw simple labelled pictures yourself, one for each step. Don't claim the checks were run.
+- **A 3D mockup** is one web page that works offline: nothing loaded from another address, and any 3D library written into the file. It can be turned by touch or mouse. It fits a phone screen.
+- Every shape comes from a line in the inventory or project file, at that size. Name the parts on the page, and mark which sizes are guesses.
+- Give it a button for each stage of use: at rest, started, running, stopped, reset. Show the energy moving along its path and what holds it back.
+- Open the page and look at it from the front, the side and above, on a narrow screen, at each stage. Look for parts floating, passing through each other, or resting on nothing. Fix those before the maker sees it.
+- **Steps** get one picture each, showing only what changes in that step.
+- **Fit:** write out the sum for each thing that has to fit, clear or reach, with the worst case of each guess. Don't say anything was checked unless you did the sum or looked at the page.
+
+**If code won't run here:** say so once, do the fit sums in the open, and draw simple labelled pictures, one for each step.

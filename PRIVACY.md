@@ -6,7 +6,7 @@ DRAFT of 28 December 2026. Covers the Process Potential plugin, made by Navigato
 
 **What goes to Claude:** what you type, photograph or attach goes to Anthropic through your own Claude account. Anthropic's privacy policy and your settings decide how long it's kept and whether it helps train models. You can check this in Claude under Settings, then Privacy.
 
-**What stays with you:** your project file, inventory, ledger, 3D pages, pictures and PDFs are ordinary files you keep where you like. We keep no copy, so there is nothing for us to delete. The shopping page remembers your choices in your own browser until you clear it.
+**What stays with you:** your project file, inventory, ledger, 3D pages, pictures and PDFs are ordinary files you keep where you like. We keep no copy, so there is nothing for us to delete.
 
 **Before you share:** leave bank cards, IDs, addresses and other people out of photos. If an idea is secret or belongs to a client, check that you're allowed to put it into an AI service first.
 

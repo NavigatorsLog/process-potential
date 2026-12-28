@@ -2,7 +2,7 @@
 
 **The idea has been in your head long enough.** Show Claude your parts and tell it what you want to make. You get 3D mockups you can play with, steps in pictures, and a plan you can build from.
 
-![A tea timer made from kitchen drawer parts, as a 3D mockup you can turn and play](images/tea-timer.jpg)
+![A paperclip lift made from drawer parts, as a 3D page Claude made with this guide](images/paperclip-lift.jpg)
 
 ## What you can do with it
 
@@ -13,8 +13,6 @@
 - **Shop from the aisle.** Photograph the shelf, get a pick for each need and a running total, then swap products and watch the design change.
 - **Finish with a page you can hand over.** One PDF with the picture, the dangers, the parts, the sizes and where each came from, and the steps.
 - **Pick it up later.** The project lives in small Markdown files that belong to you. They open in Obsidian or any text editor.
-
-![A battery light in the step by step view, with the path of the electricity drawn on it](images/card-switch.jpg)
 
 ## Three to try
 
@@ -30,16 +28,20 @@ The sizes, drawings and steps are made by AI, and AI can be wrong. Check them yo
 
 ## What it runs, sends and fetches
 
-- **Runs:** the Python scripts in `skills/process-potential/scripts/`, when Claude needs one. They read the photos and project files you give them and write pages, pictures, PDFs and text files into your working folder. Some of them start Node.js, `pdftotext` or `pdftoppm` on the same machine, or another script in that folder. In Claude Code they run on your computer, and it asks your permission as usual.
-- **Sends:** nothing. The scripts make no network calls. There is no account, tracking or analytics, and nothing goes to Navigator's Log. What you type and attach goes to Anthropic through your own Claude account, as in any chat.
-- **Fetches:** nothing by itself. The scripts use the free Python packages Pillow, NumPy and ReportLab. If one is missing, Claude may offer to install it from PyPI with `pip`. Claude may also use its own web search to look up a part.
-- **Stores:** only the files you see. The pages work offline. The shopping page remembers your choices in your own browser.
+- **Runs:** nothing of its own. It is a written guide, with no scripts in it. When Claude makes a 3D page, picture or PDF, it writes and runs its own code, as in any chat with code execution on.
+- **Sends:** nothing. There is no account, tracking or analytics, and nothing goes to Navigator's Log. What you type and attach goes to Anthropic through your own Claude account, as in any chat.
+- **Fetches:** nothing by itself. Claude may get a free code library to draw with, or use its own web search to look up a part.
+- **Stores:** only the files you see.
 
 More in the [privacy note](PRIVACY.md).
 
 ## What it needs
 
-Code execution turned on in Claude (Settings, then Capabilities). Without it, Claude can still talk the project through and draw simple pictures, but the 3D pages, checks and PDFs won't run.
+Code execution turned on in Claude (Settings, then Capabilities). Without it, Claude can still talk the project through and draw simple pictures, but it can't make the 3D pages or PDFs. Pages can differ in looks from one chat to the next, since Claude makes each one fresh.
+
+## The full kit
+
+This plugin is the guide edition. There is also a [full kit on GitHub](https://github.com/NavigatorsLog/process-potential-kit) with ready-made tools, which are Python scripts. It isn't in Claude's directory, and Anthropic hasn't reviewed it. The guide works without it.
 
 ## Help and safety reports
 
@@ -47,6 +49,6 @@ Open an issue at [github.com/NavigatorsLog/process-potential/issues](https://git
 
 ## License
 
-See [LICENSE](LICENSE). What you design and build is yours, and you may sell it. The lettering in `scripts/fonts-*.css` belongs to its own authors under the SIL Open Font License; see [third-party](third-party/).
+See [LICENSE](LICENSE). What you design and build is yours, and you may sell it.
 
 Built by Navigator's Log. Works with Claude. Independent of Anthropic, which makes Claude.
