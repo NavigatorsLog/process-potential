@@ -33,7 +33,7 @@ The sizes, drawings and steps are made by AI, and AI can be wrong. Check them yo
 - **Fetches:** nothing by itself. Claude may get a free code library to draw with, or use its own web search to look up a part.
 - **Stores:** only the files you see.
 
-More in the [privacy note](PRIVACY.md).
+[Privacy](https://github.com/NavigatorsLog/process-potential-kit/blob/main/PRIVACY.md): the full privacy note, which covers this guide and the full kit.
 
 ## What it needs
 
