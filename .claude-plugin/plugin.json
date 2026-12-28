@@ -1,0 +1,22 @@
+{
+  "name": "process-potential",
+  "displayName": "Process Potential",
+  "version": "7.3.0",
+  "description": "Show Claude your parts and tell it your idea. Get 3D mockups you can play with, steps in pictures, and a plan you can build from.",
+  "author": {
+    "name": "Navigator's Log",
+    "url": "https://github.com/NavigatorsLog"
+  },
+  "homepage": "https://github.com/NavigatorsLog/process-potential",
+  "repository": "https://github.com/NavigatorsLog/process-potential",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "maker",
+    "diy",
+    "inventor",
+    "prototype",
+    "3d-mockup",
+    "workshop",
+    "build-plan"
+  ]
+}
